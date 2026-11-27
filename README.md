@@ -100,6 +100,14 @@
 
 ### 🔨 Featured Projects
 
+#### 🤖 [AgentLens](https://github.com/ABHI002684/agentlens-ai-agent-evaluation) — AI Agent Evaluation System
+`Python` `FastAPI` `LangChain` `DeepEval` `PostgreSQL` `SQLAlchemy`
+
+- Built an evaluation framework for AI agents to assess **task completion, tool execution, response accuracy, and reasoning quality**.
+- Developed asynchronous FastAPI services with PostgreSQL and SQLAlchemy for managing evaluation workflows and results.
+- Implemented evaluation workflows using DeepEval to identify agent failures and measure response quality.
+- Designed a refund support agent with tools for **order history, refund processing, support tickets, and date lookup**.
+
 #### 🧭 [NaviVerse](https://github.com/ABHI002684/NaviVerse) — Multi-Agent AI Travel Planner
 `Python` `FastAPI` `LangGraph` `LangChain-Groq` `PostgreSQL` `Tavily` `AviationStack`
 - Designed a **multi-agent LangGraph pipeline** (flight, hotel, itinerary, and final agents) with **conditional routing and parallel execution** — agents run concurrently and adapt their path based on intermediate state instead of a fixed linear chain
